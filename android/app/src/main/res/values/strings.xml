@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Physique90</string>
+    <string name="title_activity_main">Physique90</string>
+    <string name="package_name">com.omkar.physique</string>
+    <string name="custom_url_scheme">com.omkar.physique</string>
+</resources>
